@@ -1,0 +1,252 @@
+.booking {
+  padding: 40px 20px;
+  background: linear-gradient(180deg, #f8f5f1 0%, #fff 100%);
+  min-height: calc(100vh - 80px);
+}
+
+.booking-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+/* Информация о бронировании */
+.booking-info {
+  padding: 20px;
+}
+
+.booking-info h1 {
+  font-size: 2.5rem;
+  color: #3e2723;
+  margin-bottom: 20px;
+}
+
+.booking-description {
+  font-size: 1.1rem;
+  color: #6d4c41;
+  line-height: 1.8;
+  margin-bottom: 40px;
+}
+
+.booking-features {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+.feature-icon {
+  font-size: 2rem;
+}
+
+.feature h3 {
+  color: #3e2723;
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+
+.feature p {
+  color: #6d4c41;
+}
+
+.booking-contacts {
+  background: linear-gradient(135deg, #6d4c41 0%, #5d4037 100%);
+  color: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.booking-contacts h3 {
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+}
+
+.phone {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #ffca28;
+  margin: 15px 0;
+}
+
+.work-hours {
+  color: #d7ccc8;
+  font-size: 0.95rem;
+}
+
+/* Форма бронирования */
+.booking-form-container {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.booking-form h2 {
+  color: #3e2723;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  color: #5d4037;
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid #d7ccc8;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #6d4c41;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(109, 76, 65, 0.1);
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(135deg, #6d4c41 0%, #5d4037 100%);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(93, 64, 55, 0.3);
+}
+
+.submit-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(93, 64, 55, 0.4);
+}
+
+/* Успешное бронирование */
+.booking-success {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.success-icon {
+  width: 100px;
+  height: 100px;
+  background: #4caf50;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+  margin: 0 auto 30px;
+  animation: scaleIn 0.5s ease-out;
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+.booking-success h2 {
+  color: #3e2723;
+  margin-bottom: 15px;
+}
+
+.booking-success p {
+  color: #6d4c41;
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.booking-details {
+  background: #f8f5f1;
+  padding: 25px;
+  border-radius: 12px;
+  margin: 30px 0;
+  text-align: left;
+}
+
+.booking-details p {
+  margin: 10px 0;
+  color: #5d4037;
+}
+
+.new-booking-btn {
+  padding: 12px 30px;
+  background: linear-gradient(135deg, #6d4c41 0%, #5d4037 100%);
+  color: white;
+  border-radius: 25px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.new-booking-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(93, 64, 55, 0.3);
+}
+
+/* Адаптивность */
+@media (max-width: 968px) {
+  .booking-container {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .booking-info h1 {
+    font-size: 2rem;
+  }
+
+  .booking-form-container {
+    padding: 25px;
+  }
+
+  .booking-form h2 {
+    font-size: 1.5rem;
+  }
+}
+
